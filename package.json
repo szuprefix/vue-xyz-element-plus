@@ -1,0 +1,42 @@
+{
+  "name": "xyz-element-plus",
+  "version": "1.0.2",
+  "description": "",
+  "main": "dist/xyz-element-plus.umd.js",
+  "module": "dist/xyz-element-plus.mjs",
+  "exports": {
+    ".": {
+      "import": "./dist/xyz-element-plus.mjs",
+      "require": "./dist/xyz-element-plus.umd.js"
+    },
+    "./ByDatePicker": {
+      "import": "./dist/components/ByDatePicker.js",
+      "require": "./dist/components/ByDatePicker.umd.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "vue",
+    "element-plus",
+    "component"
+  ],
+  "author": "Denis Huang",
+  "license": "ISC",
+  "dependencies": {
+    "element-plus": "^2.13.0",
+    "vue": "^3.5.26",
+    "xyz-util": "^1.0.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.3",
+    "rollup": "^4.54.0",
+    "vite": "^7.3.0"
+  }
+}
