@@ -2,7 +2,7 @@
  * Created by denishuang on 2019/8/25.
  */
 
-import {normalizeItems} from 'xyz-util'
+import {arrayNormalize} from '@xyzsaas/utils'
 
 export const defaultProps = {
     value: Object,
